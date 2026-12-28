@@ -1,0 +1,9 @@
+{
+ "versionCode": 21,
+ "versionName": "1.20",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.20/zad-1.20.apk",
+ "sha256": "b66307668f8717498c1cb15f9c7f8f7a8f4b83dfe32c4250b70db3c0954695a5",
+ "notes": "إصلاح تشغيل صوت الأذان والإقامة جوه التطبيق: الصوت بقى يتشغّل من ملف حقيقي بدل وصف أصل مضغوط، ولو التشغيل فشل بيظهر سبب الخطأ على الشاشة.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
