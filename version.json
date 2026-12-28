@@ -1,0 +1,9 @@
+{
+ "versionCode": 25,
+ "versionName": "1.24",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.24/zad-1.24.2.apk",
+ "sha256": "d561b3c80e73866e881c596891c3a0a3ddb4d1519b54b9852ffc0d997c7aaf0e",
+ "notes": "قسم المساجد القريبة من OpenStreetMap: مسافة واتجاه لكل مسجد، بحث بالاسم، وفتح الموقع على الخريطة، مع توسيع النطاق.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
