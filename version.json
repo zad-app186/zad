@@ -1,9 +1,0 @@
-{
- "versionCode": 20,
- "versionName": "1.19",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.19/zad-1.19.apk",
- "sha256": "a125b359331abb5fdf77369b51310d62b9d6c607a0fa1127644b6d54a2c1fa25",
- "notes": "إصلاح تشغيل صوت الأذان والإقامة جوه التطبيق، وحالة التشغيل بقت تبان على الزرار، مع إصلاح عرض شاشة إعدادات الأذان.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
