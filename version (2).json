@@ -1,0 +1,9 @@
+{
+ "versionCode": 18,
+ "versionName": "1.17",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.17/zad-1.17.apk",
+ "sha256": "57a3011d34b807430d1a92c7c59a8f8d481f223fc2a528cfb53dce363013cce3",
+ "notes": "الصفحة الرئيسية شبكة أيقونات، صفحة الأذكار كروت، السبحة الإلكترونية، اتجاه القبلة ببوصلة وتنبيه، وضع صامت وقت الصلاة، تنبيه التهجد، وتصحيح وقت الصلاة يدويًا.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
