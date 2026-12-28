@@ -1,9 +1,0 @@
-{
- "versionCode": 24,
- "versionName": "1.23",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.23/zad-1.23.apk",
- "sha256": "140b4f4fb14f75d0557c137637c284ff2678559d454a3f335459901be81a950a",
- "notes": "بحث في كل الأقسام: الحديث والأذكار والاستماع (بالسورة والقارئ)، ويتجاهل التشكيل زي بحث التفسير.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
