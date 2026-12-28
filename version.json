@@ -1,9 +1,0 @@
-{
- "versionCode": 23,
- "versionName": "1.22",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.22/zad-1.22.apk",
- "sha256": "ca7f3ab0fd58a21490d4167d2edaf040a4dccea40b1097de593912b82199dd3d",
- "notes": "قسم الحديث النبوي: ثلاثة كتب كاملة (الأربعون النووية، الأربعون القدسية، موطأ مالك) بأيقونات وبحث وزرار نسخ لكل حديث، مع المصدر تحت كل نص.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
