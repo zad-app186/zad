@@ -1,9 +1,0 @@
-{
- "versionCode": 26,
- "versionName": "1.25",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.25/zad-1.25.apk",
- "sha256": "8c35fd29623fd90a37cc0a0b5867cf7b3ecad1900f1736a18f43f225ecd857f6",
- "notes": "قسم الفقه والأحكام: منهاج الطالبين للنووي من OpenITI، أبواب كأيقونات، نسخ لكل مقطع، وبحث بيتجاهل التشكيل. وشاشة عن التطبيق فيها إن التطبيق مجاني لوجه الله بدون إعلانات ولا تتبع.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
