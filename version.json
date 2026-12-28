@@ -1,0 +1,9 @@
+{
+ "versionCode": 22,
+ "versionName": "1.21",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.21/zad-1.21.apk",
+ "sha256": "d7982d5bdfd76f5a47a1fc6044edd839077964d609a93a393ed5f2d17274446c",
+ "notes": "أصوات أذان حقيقية جديدة من ويكيميديا كومنز بترخيص حر (المسجد الحرام، الشلقار، تسجيل ميداني) مع ذكر المصدر والترخيص، بجانب إصلاح تشغيل الصوت.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
