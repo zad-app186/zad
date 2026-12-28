@@ -1,9 +1,0 @@
-{
- "versionCode": 17,
- "versionName": "1.16",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.16/zad-1.16.apk",
- "sha256": "142472fdae43603209baa10ef12e7406996a04009fed884c94b3841f795445d6",
- "notes": "شاشة اختيار صوت الأذان مع معاينة وإضافة صوت من الموبايل، شاشة أذان كاملة وقت الصلاة، إعدادات الأذان (الصوت، كامل أو قصير، تذكير قبل الصلاة، الإقامة، قلب الموبايل، أزرار الصوت)، وأزرار نسخ الآية والتفسير.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
