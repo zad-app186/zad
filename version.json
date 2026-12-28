@@ -1,0 +1,9 @@
+{
+ "versionCode": 19,
+ "versionName": "1.18",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.18/zad-1.18.apk",
+ "sha256": "bf6e5d6841eb498f6d7265c95863bee77de20f1e04a8acae4fd1e878e7784cde",
+ "notes": "إصلاح عرض شاشة إعدادات الأذان على عروض الموبايل الصغيرة، مع كل جديد 1.17: شبكة الأيقونات، كروت الأذكار، السبحة، القبلة، الصامت، التهجد، وتصحيح المواقيت.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
