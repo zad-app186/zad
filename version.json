@@ -1,9 +1,9 @@
 {
- "versionCode": 15,
- "versionName": "1.14",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.14/zad-1.14.apk",
- "sha256": "04e7033873dd7211160fc40d03884191943db3cd316388c1f426e7d4ae069f5f",
- "notes": "قسم التفسير كامل لكل آية، اختيار صوت الأذان (عاقب عزيز، مسجد الحسن الثاني، إقامة رمضان)، وشاشة التحديثات.",
+ "versionCode": 16,
+ "versionName": "1.15",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.15/zad-1.15.apk",
+ "sha256": "c811481597d69ccb4c96a8562f6a9014fdab808b3ecee9332f95b478df7d5bae",
+ "notes": "الأذان بقى مسموع جوه التطبيق بإذنك، وزرار تجربة للصوت، وبحث في الآيات داخل التفسير.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
  "hijriSha256": ""
 }
