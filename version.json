@@ -1,8 +1,8 @@
 {
-          "versionCode": 77,
-          "versionName": "1.77",
-          "apk": "https://github.com/zad-app186/zad/releases/download/v1.77/zad-1.77.apk",
-          "sha256": "19f9cebef5435995b5471b0979f3f5706eb4cebcc91430143f42080b7876cb81",
-          "notes": "العد التنازلي بقى «باقي ٨ ساعة و٥٠ دقيقة» من غير «(بكرة)» في كارت الصلاة وشاشة المواقيت.",
-          "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+           "versionCode": 78,
+           "versionName": "1.78",
+           "apk": "https://github.com/zad-app186/zad/releases/download/v1.78/zad-1.78.apk",
+           "sha256": "72589b6fbb6abe8b2081bb5c5fdf1fb64a03fc36ef904704a6f95fceeca74f89",
+           "notes": "فتاوى النساء: ٥٢ مسألة من الفتاوى الكبرى + رسالة «حجاب المرأة» كاملة، بعناوينها الأصلية ونصها الحرفي. المكتبة اكتملت.",
+           "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
