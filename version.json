@@ -1,8 +1,8 @@
 {
- "versionCode": 41,
- "versionName": "1.40",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.40/zad-1.40.apk",
- "sha256": "cf20af0ee7ee71b322156cde9a91c0b783dcbbf064dedf59e4da702b2b1093af",
- "notes": "علامات التشكيل بقت من نفس خط النص وبلونه الأبيض في كل الأقسام + أرقام الآيات زي 1.39.",
+ "versionCode": 42,
+ "versionName": "1.41",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.41/zad-1.41.apk",
+ "sha256": "f3cbe99bf0077994cc5360f1b5c23a0c721bbd731afe4385bfa729fb4f42bfa5",
+ "notes": "تباعد سطور المصحف اتظبط: صفوف متساوية بدون تداخل ولا قص، وعدد الأسطر ثابت في كل صفحة. + وضع فاتح وداكن لكل التطبيق مع زرار سريع في المصحف واختيار فاتح/داكن/تلقائي في الإعدادات.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
