@@ -1,8 +1,8 @@
 {
-                        "versionCode": 80,
-                        "versionName": "1.80",
-                        "apk": "https://github.com/zad-app186/zad/releases/download/v1.80/zad-1.80.apk",
-                        "sha256": "d8c7c8c0d76ff512cf743877437b065251f98e432b329563022d058561651d9e",
-                        "notes": "خط قرآني حقيقي Amiri Quran (رخصة OFL) وشكل صفحة مصحف: الآيات مسحوبة على عرض السطر، أرقام الآيات في زخرفة نجمية، وخلفية ورقية دافئة. شيل شريط التنقل السفلي والتنقل بالتمرير/السحب. مكية أو مدنية لكل سورة، والجزء والحزب في أعلى كل صفحة (٦٠ حزبًا).",
-                        "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+              "versionCode": 81,
+              "versionName": "1.81",
+              "apk": "https://github.com/zad-app186/zad/releases/download/v1.81/zad-1.81.apk",
+              "sha256": "e6cda0d1244dff8801180a700198315512dc1021bd139307851e7110b5674930",
+              "notes": "التشكيل بقى بنفس لون النص في الفاتح والداكن وفي كل شاشة فيها آية، وإطار ذهبي مزدوج للصفحة، وعنوان السورة بين خطين زخرفيين. النص القرآني زي ما هو حرفيًا.",
+              "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
