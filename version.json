@@ -1,8 +1,8 @@
 {
- "versionCode": 48,
- "versionName": "1.47",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.47/zad-1.47.apk",
- "sha256": "70089d472ab17242f27a3fbd7008ae4b5b960bd8022fbb36f7db606b5184aefd",
- "notes": "المكتبة: كتاب الزكاة من المغني لابن قدامة (٢٧١ بابًا و١١٣٤ مقطعًا) بنص حرفي، واتشال كارت الفقه من الرئيسية والفقه بقى من المكتبة بس. تسعة أبواب متاحة والباقي قريبًا.",
+ "versionCode": 49,
+ "versionName": "1.48",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.48/zad-1.48.apk",
+ "sha256": "3ae173ea27cfeb3e2f0a2612ce63e4002eb040b831bd7c3c69d41dd736d9d23e",
+ "notes": "رجوع قسم الفقه القديم كباب في المكتبة: «الفقه — منهاج الطالبين» للنووي، ٥٢ كتابًا و١١٩ بابًا بنص حرفي. الرئيسية زي ما هي بدون كارت فقه، والمكتبة ١٠ أبواب متاحة.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
