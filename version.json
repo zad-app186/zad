@@ -1,8 +1,8 @@
 {
- "versionCode": 60,
- "versionName": "1.59",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.59/zad-1.59.apk",
- "sha256": "6437a3290fb1993c11ffb89e38013033704feb0d00d34becb6f28fd9e98dc7da",
- "notes": "المكتبة: باب الصحابة — «الاستيعاب في معرفة الأصحاب» لابن عبد البر، ٤٠٦ أبواب و١٥٣١٧ مقطعًا. تسعة عشر بابًا متاحًا.",
+ "versionCode": 61,
+ "versionName": "1.60",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.60/zad-1.60.apk",
+ "sha256": "9d4797411e806e9f007baae6508c1bf347fdf561ab24408e20a12b8d8c562ebf",
+ "notes": "المكتبة: باب دلائل النبوة — «دلائل النبوة» للبيهقي، ٦٥٥ بابًا و٦٣٦٦ مقطعًا. و«إعجاز القرآن (مختارات)» بخط بيوضّح إنه مقاطع مختارة. عشرون بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
