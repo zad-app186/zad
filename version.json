@@ -1,8 +1,8 @@
 {
- "versionCode": 55,
- "versionName": "1.54",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.54/zad-1.54.apk",
- "sha256": "13b14fff734704c207370a425492d0d62b2beb0d2f63e81c29e0aabf40589727",
- "notes": "المكتبة: باب الفرائض والوصية من المغني لابن قدامة (٣٨٧ بابًا و١٣٣٩ مقطعًا) بنص حرفي وعناوين من المصدر. خمسة عشر بابًا متاحًا والباقي قريبًا.",
+ "versionCode": 56,
+ "versionName": "1.55",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.55/zad-1.55.apk",
+ "sha256": "4eda9176e2feff35e57f8df005fc8f17b1c9cb07142ed85a7c94f52b2b4638a3",
+ "notes": "المكتبة: باب باقي المعاملات من المغني (١٨ كتابًا: الرهن، المفلس، الحجر، الصلح، الحوالة، الشركة، الوكالة، الإقرار، العارية، الغصب، الشفعة، المساقاة، الإجارات، إحياء الموات، الوقوف، الهبة، اللقطة، اللقيط) — ١٢٠٧ بابًا و٤٨٢٦ مقطعًا. ستة عشر بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
