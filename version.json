@@ -1,8 +1,8 @@
 {
- "versionCode": 54,
- "versionName": "1.53",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.53/zad-1.53.apk",
- "sha256": "1b90edd7af6dae8c751c60e83096000684e1f572e402bbd30a296bc6dac28c27",
- "notes": "المكتبة: باب فقه الأسرة من المغني (النكاح، الصداق، الخلع، الطلاق، العدد، الرضاع، النفقات) — ٩٥٩ بابًا و٣١٥١ مقطعًا بنص حرفي. أربعة عشر بابًا متاحًا والباقي قريبًا.",
+ "versionCode": 55,
+ "versionName": "1.54",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.54/zad-1.54.apk",
+ "sha256": "13b14fff734704c207370a425492d0d62b2beb0d2f63e81c29e0aabf40589727",
+ "notes": "المكتبة: باب الفرائض والوصية من المغني لابن قدامة (٣٨٧ بابًا و١٣٣٩ مقطعًا) بنص حرفي وعناوين من المصدر. خمسة عشر بابًا متاحًا والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
