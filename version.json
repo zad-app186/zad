@@ -1,8 +1,8 @@
 {
-              "versionCode": 86,
-              "versionName": "1.86",
-              "apk": "https://github.com/zad-app186/zad/releases/download/v1.86/zad-1.86.apk",
-              "sha256": "921c9527d1155d8f989210e2ba540f55d195e85f2def2f4e90bcd098447bd1e4",
-              "notes": "وضع القراءة: لمسة على الصفحة تخفي شريط التطبيق والفوتر مع بعض بلمسة، والصفحة تاخد الشاشة كلها والنص يكبر، ولمسة تانية ترجّعهم. السحب الأفقي لسه بيقلّب الصفحة. النص القرآني ما اتغيّرش.",
-              "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+                "versionCode": 87,
+                "versionName": "1.87",
+                "apk": "https://github.com/zad-app186/zad/releases/download/v1.87/zad-1.87.2.apk",
+                "sha256": "73a709f31dbe34a4e04a922f3b4b735823cbe728fce0a130cd77931fe12ac4e7",
+                "notes": "اتشال صوت الإقامة المدمج من التطبيق خالص. المكتبة بقت تفتح أسرع بكتير: كل باب في ملف لوحده والفهرس ٩٣٢ كيلوبايت بدل ٤٧ ميجا، والبحث جوّه الباب شغال والمكتبة أوفلاين. جديد: الختمة — خطة ورد يومي ٣٠ أو ٦٠ أو ٩٠ يوم أو عدد أيام تحدده انت، مع تتبع اللي خلصته.",
+                "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
