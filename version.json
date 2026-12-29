@@ -1,9 +1,0 @@
-{
- "versionCode": 27,
- "versionName": "1.26",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.26/zad-1.26.2.apk",
- "sha256": "cf409da0b4584f28a0acf0073e1b9c2221b9b7e436c8c36d49eb520f5b636e7d",
- "notes": "قصص الأنبياء والغزوات: آيات القرآن مع تفسير المختصر آية آية، بأيقونات ونسخ وبحث بيتجاهل التشكيل.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
-}
