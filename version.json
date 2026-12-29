@@ -1,8 +1,8 @@
 {
- "versionCode": 57,
- "versionName": "1.56",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.56/zad-1.56.apk",
- "sha256": "30c517075663e02c0a6845a6651b9ac0ae8115b548dff9c3a3da09aa58ca3214",
- "notes": "المكتبة: باب علوم القرآن من «الإتقان» للسيوطي (٧٧ بابًا و١٠٥١٦ مقطعًا)، وشاشة «عن التطبيق» فيها نص تعريف صاحب التطبيق. سبعة عشر بابًا متاحًا.",
+ "versionCode": 58,
+ "versionName": "1.57",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.57/zad-1.57.apk",
+ "sha256": "7e6f2c7201786fd21b695582bf499d5848fbf476d9883a0caa7de981c41a25cb",
+ "notes": "فهرس الأبواب في الكتب الكبيرة (أي باب فوق ٣٠٠٠ مقطع): شبكة أبواب تفتح الباب لوحده، والبحث شغال في الباب كله. وصوت افتتاحية عند فتح التطبيق مع مفتاح في الإعدادات.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
