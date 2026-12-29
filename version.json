@@ -1,8 +1,8 @@
 {
-           "versionCode": 78,
-           "versionName": "1.78",
-           "apk": "https://github.com/zad-app186/zad/releases/download/v1.78/zad-1.78.apk",
-           "sha256": "72589b6fbb6abe8b2081bb5c5fdf1fb64a03fc36ef904704a6f95fceeca74f89",
-           "notes": "فتاوى النساء: ٥٢ مسألة من الفتاوى الكبرى + رسالة «حجاب المرأة» كاملة، بعناوينها الأصلية ونصها الحرفي. المكتبة اكتملت.",
-           "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+            "versionCode": 79,
+            "versionName": "1.79",
+            "apk": "https://github.com/zad-app186/zad/releases/download/v1.79/zad-1.79.apk",
+            "sha256": "c3500e9d44a77597eb600ad051da5ba422df7049b1e6fde353f1af195b8b099b",
+            "notes": "صفحة المصحف: خط أكبر وهوامش أقل وضبط أحسن، وزرار تكبير/تصغير محفوظ. التقسيم ٦٠٤ صفحة متحقق بالعد الفعلي على ٦٢٣٦ آية.",
+            "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
