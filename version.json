@@ -1,8 +1,8 @@
 {
- "versionCode": 42,
- "versionName": "1.41",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.41/zad-1.41.apk",
- "sha256": "f3cbe99bf0077994cc5360f1b5c23a0c721bbd731afe4385bfa729fb4f42bfa5",
- "notes": "تباعد سطور المصحف اتظبط: صفوف متساوية بدون تداخل ولا قص، وعدد الأسطر ثابت في كل صفحة. + وضع فاتح وداكن لكل التطبيق مع زرار سريع في المصحف واختيار فاتح/داكن/تلقائي في الإعدادات.",
+ "versionCode": 43,
+ "versionName": "1.42",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.42/zad-1.42.apk",
+ "sha256": "cbdcddcafd20c7cc483f013cbbb7615b1dfafc2774617b5918302633027f25bb",
+ "notes": "قسم الغزوات بقى كامل: ٢٨ غزوة بترتيبها الزمني من الأبواء لتبوك، ومؤتة والسرايا اتسمّت سرية، والأسماء المشهورة باسمين مكتوبة بالاسمين، وكل باب بسرده من المصدر.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
