@@ -1,8 +1,8 @@
 {
-       "versionCode": 74,
-       "versionName": "1.74",
-       "apk": "https://github.com/zad-app186/zad/releases/download/v1.74/zad-1.74.apk",
-       "sha256": "c9cf0df8f1e68eda547413394871081a761a8277c1e552d8109c99fda5958348",
-       "notes": "كارت الصلاة في أول الرئيسية: الصلاة القادمة ووقتها والعد التنازلي، خلفية سما مرسومة في الكود بتتغير حسب وقت اليوم، التاريخ الهجري والميلادي، وصف الصلوات الخمس.",
-       "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+        "versionCode": 75,
+        "versionName": "1.75",
+        "apk": "https://github.com/zad-app186/zad/releases/download/v1.75/zad-1.75.apk",
+        "sha256": "6001ebf258ac5aea8a8a3bf332d4085a6513d38ef061c1dc0655522dd0935819",
+        "notes": "الفتاوى الكبرى لابن تيمية كاملة: ١٢٦٧ مسألة بعناوينها الأصلية و٣٦٤٢ مقطعًا، نص حرفي من OpenITI (Shamela0009690).",
+        "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
