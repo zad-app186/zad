@@ -1,8 +1,8 @@
 {
- "versionCode": 49,
- "versionName": "1.48",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.48/zad-1.48.apk",
- "sha256": "3ae173ea27cfeb3e2f0a2612ce63e4002eb040b831bd7c3c69d41dd736d9d23e",
- "notes": "رجوع قسم الفقه القديم كباب في المكتبة: «الفقه — منهاج الطالبين» للنووي، ٥٢ كتابًا و١١٩ بابًا بنص حرفي. الرئيسية زي ما هي بدون كارت فقه، والمكتبة ١٠ أبواب متاحة.",
+ "versionCode": 50,
+ "versionName": "1.49",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.49/zad-1.49.apk",
+ "sha256": "725bb38de834dcb511b17bb6133ce9cd5c8636abe2730c1388be258a7f9ac729",
+ "notes": "المكتبة: كتاب الصيام من المغني لابن قدامة (١١٢ بابًا و٤١٦ مقطعًا) بنص حرفي وعناوين من المصدر. أحد عشر بابًا متاحًا والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
