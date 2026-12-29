@@ -1,8 +1,8 @@
 {
- "versionCode": 65,
- "versionName": "1.64",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.64/zad-1.64.apk",
- "sha256": "cf5a682b8069a938e270de073cedec641a407142bdb26ec3c1a526027af9164a",
- "notes": "صوت الأذان من موبايلك: سطر «من موبايلك» في قائمة أصوات الأذان يختار ملف صوت من جهازك (mp3/m4a/ogg)، بيتحفظ جوه التطبيق ويشتغل أوفلاين مع إشعار الأذان.",
+ "versionCode": 66,
+ "versionName": "1.65",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.65/zad-1.65.apk",
+ "sha256": "d001a6f440ee9fdeff54b75a208d3c5462057dcdb44731bb2418821650982512",
+ "notes": "المكتبة: باب الرقائق والمواعظ — «الزهد والرقائق» لابن المبارك، ٨٤ بابًا و١٦٤٦ أثرًا. ثلاثة وعشرون بابًا متاحًا من ٢٧.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
