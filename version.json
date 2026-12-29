@@ -1,8 +1,8 @@
 {
- "versionCode": 68,
- "versionName": "1.68",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.68/zad-1.68.apk",
- "sha256": "fe0dccb627636622709243d92bb188f61af8dbfcff030694ef5c03ca521a0a3d",
- "notes": "السنة والبدعة: كتاب «السنة» لأبي بكر المروزي (ت ٢٩٤هـ) — ٣٩١ حديثًا وأثرًا، والنص كامل من طبعة شمس المنهاج عبر OpenITI.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+  "versionCode": 69,
+  "versionName": "1.69",
+  "apk": "https://github.com/zad-app186/zad/releases/download/v1.69/zad-1.69.apk",
+  "sha256": "9d6039e764b04e4c1a2485493fb74cb9d6bd6ed1cfb65f8691dfebd585a427f1",
+  "notes": "«أصواتي»: سمّي أصواتك من موبايلك، واحذف، واختار صوت لكل صلاة، والافتراضي نغمة النظام لو مفيش صوت مختار.",
+  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
