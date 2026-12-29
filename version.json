@@ -1,8 +1,8 @@
 {
- "versionCode": 58,
- "versionName": "1.57",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.57/zad-1.57.apk",
- "sha256": "7e6f2c7201786fd21b695582bf499d5848fbf476d9883a0caa7de981c41a25cb",
- "notes": "فهرس الأبواب في الكتب الكبيرة (أي باب فوق ٣٠٠٠ مقطع): شبكة أبواب تفتح الباب لوحده، والبحث شغال في الباب كله. وصوت افتتاحية عند فتح التطبيق مع مفتاح في الإعدادات.",
+ "versionCode": 59,
+ "versionName": "1.58",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.58/zad-1.58.apk",
+ "sha256": "80fe64c9c3a2fc5d4853f624fe774cea76642781fb904cf6a5d0065f6dcd09c5",
+ "notes": "المكتبة: باب مصطلح الحديث — «إرشاد طلاب الحقائق» للنووي، ٦٧ بابًا و١٤٠٠ مقطع. ثمانية عشر بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
