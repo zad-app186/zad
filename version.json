@@ -1,8 +1,8 @@
 {
- "versionCode": 66,
- "versionName": "1.65",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.65/zad-1.65.apk",
- "sha256": "d001a6f440ee9fdeff54b75a208d3c5462057dcdb44731bb2418821650982512",
- "notes": "المكتبة: باب الرقائق والمواعظ — «الزهد والرقائق» لابن المبارك، ٨٤ بابًا و١٦٤٦ أثرًا. ثلاثة وعشرون بابًا متاحًا من ٢٧.",
+ "versionCode": 67,
+ "versionName": "1.66",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.66/zad-1.66.apk",
+ "sha256": "942fcdaa3855a7cb583a9e3dc51d0a16364ccb46a648ec02fb21fc5642fe2bf1",
+ "notes": "قائمة صوت الأذان بقت «من موبايلك» بس: اتشالت الأصوات المضمّنة (حجم التطبيق نزل لـ١١ م.ب)، ولو مفيش صوت مختار التنبيه بيشتغل بنغمة النظام، والإعدادات القديمة بترجع لـ«مفيش صوت» من غير أخطاء.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
