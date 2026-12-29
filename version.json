@@ -1,0 +1,9 @@
+{
+ "versionCode": 28,
+ "versionName": "1.27",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.27/zad-1.27.apk",
+ "sha256": "3636099e4538f39ecb848cd42cada041d1fe88c538790437be13fe1ff8b3183e",
+ "notes": "إزالة قسم الغزوات، وقصص الأنبياء بقت سرد من كتاب ابن كثير (OpenITI) بأبواب كأيقونات ونسخ وبحث.",
+ "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
+ "hijriSha256": ""
+}
