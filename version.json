@@ -1,8 +1,8 @@
 {
- "versionCode": 52,
- "versionName": "1.51",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.51/zad-1.51.apk",
- "sha256": "c888d1b9644fe69ce259cc891a3f3df9cfe413dc2621faa45fe009eaff8eaff7",
- "notes": "المكتبة: كتاب البيوع (المعاملات) من المغني لابن قدامة (٤٣٠ بابًا و١٦٥٣ مقطعًا) بنص حرفي وعناوين من المصدر. ثلاثة عشر بابًا متاحًا والباقي قريبًا.",
+ "versionCode": 53,
+ "versionName": "1.52",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.52/zad-1.52.apk",
+ "sha256": "979460afc9bdc93046a23c5b47cbf069b508e1198b297128bcf9f51916e33edc",
+ "notes": "توحيد اسم التطبيق على «زاد»: اسم الأيقونة تحت التطبيق بقى زاد بدل نور، وباقي المواضع كانت زاد أصلًا. مفيش تغيير في المحتوى.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
