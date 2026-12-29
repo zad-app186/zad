@@ -1,8 +1,8 @@
 {
-                "versionCode": 87,
-                "versionName": "1.87",
-                "apk": "https://github.com/zad-app186/zad/releases/download/v1.87/zad-1.87.2.apk",
-                "sha256": "73a709f31dbe34a4e04a922f3b4b735823cbe728fce0a130cd77931fe12ac4e7",
-                "notes": "اتشال صوت الإقامة المدمج من التطبيق خالص. المكتبة بقت تفتح أسرع بكتير: كل باب في ملف لوحده والفهرس ٩٣٢ كيلوبايت بدل ٤٧ ميجا، والبحث جوّه الباب شغال والمكتبة أوفلاين. جديد: الختمة — خطة ورد يومي ٣٠ أو ٦٠ أو ٩٠ يوم أو عدد أيام تحدده انت، مع تتبع اللي خلصته.",
-                "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+  "versionCode": 89,
+  "versionName": "1.89",
+  "apk": "https://github.com/zad-app186/zad/releases/download/v1.89/zad-1.89.apk",
+  "sha256": "de2906f670d0a4189c233cb7cff96f3e7aec602983898807ca0e1d91151dd4ad",
+  "notes": "البسملة بخط المصحف قبل أول آية في كل سورة، وإصلاح ترقيم الصفحات (٣٦ صفحة) ليطابق مصحف المدينة. تفسير ابن كثير بدل المختصر، وتصحيح رموز كتب العقيدة، وبحث السور بالهمزات، ونغمة الافتتاحية مقفولة افتراضيًا. ملاحظة: التوقيع بمفتاح جديد، لازم مسح النسخة القديمة قبل التثبيت.",
+  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
