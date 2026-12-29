@@ -1,8 +1,8 @@
 {
- "versionCode": 46,
- "versionName": "1.45",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.45/zad-1.45.apk",
- "sha256": "b01a0364548f4c31ef3faa1b23a457fc72c1f238a575ffb3a5f029f73e4458b3",
- "notes": "المكتبة: باب الفقه والأحكام (الطهارة) من المغني لابن قدامة، ٣٨٤ بابًا و١٥٥٣ مقطعًا بنص حرفي وعناوين من المصدر والموضع تحت كل مقطع. سبعة أبواب متاحة والباقي قريبًا.",
+ "versionCode": 47,
+ "versionName": "1.46",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.46/zad-1.46.apk",
+ "sha256": "90ef71462ebb59a3dbfd708b7e505379b9788bb4b9a04799ccdf22cfc6caa626",
+ "notes": "المكتبة: كتاب الصلاة من المغني لابن قدامة، ٥٧٧ بابًا و٢١٨٤ مقطعًا بنص حرفي وعناوين من المصدر والموضع تحت كل مقطع. ثمانية أبواب متاحة والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
