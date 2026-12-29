@@ -1,8 +1,8 @@
 {
-              "versionCode": 83,
-              "versionName": "1.83",
-              "apk": "https://github.com/zad-app186/zad/releases/download/v1.83/zad-1.83.apk",
-              "sha256": "250509745fd5ea375fa8ea7a6b30a2c48ca7588e4aac3346e6415f95e47ed55d",
-              "notes": "زخرفة رقم الآية بقت دائرتين رفيعتين مع زخرفة صغيرة والرقم في قلبها زي مصحف نسك، والهيدر والإطار أخف فالصفحة خدت مساحة نص أكبر. الخط والتشكيل و١٥ سطر زي 1.82، والنص القرآني ما اتغيّرش.",
+              "versionCode": 84,
+              "versionName": "1.84",
+              "apk": "https://github.com/zad-app186/zad/releases/download/v1.84/zad-1.84.apk",
+              "sha256": "27d34331ab6c2bced3abe3591f8fc091709c58bd0c1414a35299695c30d71e7c",
+              "notes": "صفحة المصحف full-bleed: الورق مالي الشاشة من غير إطار، والجزء والحزب انتقلوا للشريط العلوي، ورقم الصفحة مع +/− تحت. زخرفة رقم الآية دائرتين والرقم في قلبها، ١٥ سطر، والتشكيل بلون النص. النص القرآني ما اتغيّرش.",
               "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
