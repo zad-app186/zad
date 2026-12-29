@@ -1,8 +1,8 @@
 {
-              "versionCode": 85,
-              "versionName": "1.85",
-              "apk": "https://github.com/zad-app186/zad/releases/download/v1.85/zad-1.85.apk",
-              "sha256": "abc136328729d52067a601e97edca123d148fbd07bbba761c75d5d1e721c5c1c",
-              "notes": "الصفحة بقت تاخد الشاشة كلها: شريط +/− ورقم الصفحة مخفي افتراضيًا وبيظهر بلمسة ٤ ثواني. full-bleed من غير إطار، الجزء والحزب في الشريط العلوي، زخرفة رقم الآية دائرتين والرقم في قلبها، ١٥ سطر، التشكيل بلون النص. النص القرآني ما اتغيّرش.",
+              "versionCode": 86,
+              "versionName": "1.86",
+              "apk": "https://github.com/zad-app186/zad/releases/download/v1.86/zad-1.86.apk",
+              "sha256": "921c9527d1155d8f989210e2ba540f55d195e85f2def2f4e90bcd098447bd1e4",
+              "notes": "وضع القراءة: لمسة على الصفحة تخفي شريط التطبيق والفوتر مع بعض بلمسة، والصفحة تاخد الشاشة كلها والنص يكبر، ولمسة تانية ترجّعهم. السحب الأفقي لسه بيقلّب الصفحة. النص القرآني ما اتغيّرش.",
               "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
