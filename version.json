@@ -1,8 +1,8 @@
 {
-   "versionCode": 70,
-   "versionName": "1.70",
-   "apk": "https://github.com/zad-app186/zad/releases/download/v1.70/zad-1.70.apk",
-   "sha256": "dccdd75dd2dce3e09b4cfd46aa6f1d64ceb59b778db63441c15485ee673d282a",
-   "notes": "صوت مستقل للإقامة، وتصنيفات في «أصواتي»: الأذان والإقامة، لكل واحد صوته من موبايلك ونغمة النظام لو مفيش اختيار.",
-   "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+    "versionCode": 71,
+    "versionName": "1.71",
+    "apk": "https://github.com/zad-app186/zad/releases/download/v1.71/zad-1.71.apk",
+    "sha256": "9abb8bf06545f986e9970f630bc4c2e9c003aeec9a3339a08bb596f27a48657a",
+    "notes": "تنبيه صوتي قبل الصلاة بصوت عربي واضح يقول اسم الصلاة، بخمسة مقاطع مضمّنة أوفلاين، ومدة ١٠/١٥/٢٠ دقيقة، وتصنيف «تنبيه قبل الصلاة» في أصواتي.",
+    "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
