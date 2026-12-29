@@ -1,8 +1,8 @@
 {
- "versionCode": 30,
- "versionName": "1.29",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.29/zad-1.29.apk",
- "sha256": "591981ee25b81d2919646c689bd3ed6de029cfc5a5e605b2b7802a44f706f87a",
- "notes": "قسم المكتبة الجديد + الأحاديث القدسية الأربعون كاملة، ببحث يتجاهل التشكيل وزر نسخ لكل حديث.",
+ "versionCode": 32,
+ "versionName": "1.31",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.31/zad-1.31.apk",
+ "sha256": "00100863aab827d598f3f0265d826afca1656f63870492740796803400d9ba53",
+ "notes": "فهرس الفقه الجديد: ٥٢ بابًا مرتبة، ١١٩ فصلًا من منهاج الطالبين، بحث يتجاهل التشكيل وزر نسخ لكل فصل.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
