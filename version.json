@@ -1,8 +1,8 @@
 {
-    "versionCode": 71,
-    "versionName": "1.71",
-    "apk": "https://github.com/zad-app186/zad/releases/download/v1.71/zad-1.71.apk",
-    "sha256": "9abb8bf06545f986e9970f630bc4c2e9c003aeec9a3339a08bb596f27a48657a",
-    "notes": "تنبيه صوتي قبل الصلاة بصوت عربي واضح يقول اسم الصلاة، بخمسة مقاطع مضمّنة أوفلاين، ومدة ١٠/١٥/٢٠ دقيقة، وتصنيف «تنبيه قبل الصلاة» في أصواتي.",
-    "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+     "versionCode": 72,
+     "versionName": "1.72",
+     "apk": "https://github.com/zad-app186/zad/releases/download/v1.72/zad-1.72.apk",
+     "sha256": "8c15fc097bd7ffb755611d300d6dbf69f5445fcf024589d7493f4993d4786acb",
+     "notes": "المواقيت: مذهب العصر (شافعي/مالكي/حنبلي/حنفي)، المرتفعات، التوقيت الصيفي، تصحيح يدوي −٣٠..+٣٠، وعدّاد الإقامة مع إقامة لكل صلاة.",
+     "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
