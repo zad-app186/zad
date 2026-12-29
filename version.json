@@ -1,8 +1,8 @@
 {
  "versionCode": 68,
- "versionName": "1.67",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.67/zad-1.67.apk",
- "sha256": "6523919f20d88f06d729ec7b2ff595d0f1262f38abd69f4f2fad058b1decbcad",
- "notes": "المكتبة: باب القضاء والقدر — «القضاء والقدر» للبيهقي، ٣٠ بابًا و٦٦٩ أثرًا. أربعة وعشرون بابًا متاحًا من ٢٧.",
+ "versionName": "1.68",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.68/zad-1.68.apk",
+ "sha256": "fe0dccb627636622709243d92bb188f61af8dbfcff030694ef5c03ca521a0a3d",
+ "notes": "السنة والبدعة: كتاب «السنة» لأبي بكر المروزي (ت ٢٩٤هـ) — ٣٩١ حديثًا وأثرًا، والنص كامل من طبعة شمس المنهاج عبر OpenITI.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
