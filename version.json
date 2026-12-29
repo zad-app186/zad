@@ -1,8 +1,8 @@
 {
-     "versionCode": 72,
-     "versionName": "1.72",
-     "apk": "https://github.com/zad-app186/zad/releases/download/v1.72/zad-1.72.apk",
-     "sha256": "8c15fc097bd7ffb755611d300d6dbf69f5445fcf024589d7493f4993d4786acb",
-     "notes": "المواقيت: مذهب العصر (شافعي/مالكي/حنبلي/حنفي)، المرتفعات، التوقيت الصيفي، تصحيح يدوي −٣٠..+٣٠، وعدّاد الإقامة مع إقامة لكل صلاة.",
-     "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+      "versionCode": 73,
+      "versionName": "1.73",
+      "apk": "https://github.com/zad-app186/zad/releases/download/v1.73/zad-1.73.apk",
+      "sha256": "d6461ea53529bf1a14ae1a2c75a7d472cb363dcdfe08dafbda4c03348d2caf0e",
+      "notes": "إعدادات الأذان: أذان كامل/مختصر/تنبيه بس، تنبيه الصلاة على النبي (الجمعة أو كل يوم بعدد مرات)، وتذكير سورة الكهف يوم الجمعة بميعاد.",
+      "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
