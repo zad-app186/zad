@@ -1,8 +1,8 @@
 {
- "versionCode": 37,
- "versionName": "1.36",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.36/zad-1.36.apk",
- "sha256": "f79f2edec022c0ca6f5a993f96ef4575f071b5d419afd59c6eff8e02df31a326",
- "notes": "تنظيف نصوص الغزوات من علامات المصدر، عناوين قصيرة، وإضافة غزوة تبوك (١٩ بابًا).",
+ "versionCode": 38,
+ "versionName": "1.37",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.37/zad-1.37.apk",
+ "sha256": "86d80e29b2a06d5d94644b08889f0320b89d724479ad7c45d5622ddff308758f",
+ "notes": "صفحة المصحف بألوان بيضاء (إطار، أرقام الآيات، رقم الصفحة) + إصلاحات الغزوات: تنظيف النصوص، عناوين قصيرة، وغزوة تبوك.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
