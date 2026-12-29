@@ -1,8 +1,8 @@
 {
-      "versionCode": 73,
-      "versionName": "1.73",
-      "apk": "https://github.com/zad-app186/zad/releases/download/v1.73/zad-1.73.apk",
-      "sha256": "d6461ea53529bf1a14ae1a2c75a7d472cb363dcdfe08dafbda4c03348d2caf0e",
-      "notes": "إعدادات الأذان: أذان كامل/مختصر/تنبيه بس، تنبيه الصلاة على النبي (الجمعة أو كل يوم بعدد مرات)، وتذكير سورة الكهف يوم الجمعة بميعاد.",
-      "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+       "versionCode": 74,
+       "versionName": "1.74",
+       "apk": "https://github.com/zad-app186/zad/releases/download/v1.74/zad-1.74.apk",
+       "sha256": "c9cf0df8f1e68eda547413394871081a761a8277c1e552d8109c99fda5958348",
+       "notes": "كارت الصلاة في أول الرئيسية: الصلاة القادمة ووقتها والعد التنازلي، خلفية سما مرسومة في الكود بتتغير حسب وقت اليوم، التاريخ الهجري والميلادي، وصف الصلوات الخمس.",
+       "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
