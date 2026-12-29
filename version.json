@@ -1,8 +1,8 @@
 {
- "versionCode": 61,
- "versionName": "1.60",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.60/zad-1.60.apk",
- "sha256": "9d4797411e806e9f007baae6508c1bf347fdf561ab24408e20a12b8d8c562ebf",
- "notes": "المكتبة: باب دلائل النبوة — «دلائل النبوة» للبيهقي، ٦٥٥ بابًا و٦٣٦٦ مقطعًا. و«إعجاز القرآن (مختارات)» بخط بيوضّح إنه مقاطع مختارة. عشرون بابًا متاحًا.",
+ "versionCode": 62,
+ "versionName": "1.61",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.61/zad-1.61.apk",
+ "sha256": "3833a2cc0deb7c0127029b4c1a278ff8a3510c7014035e505df16b63f2a69810",
+ "notes": "المكتبة: باب الدعاء والذكر — «الوابل الصيب» لابن القيم، ١٦١ بابًا و١٣١١ مقطعًا. واحد وعشرون بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
