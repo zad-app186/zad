@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "1.69",
-  "apk": "https://github.com/zad-app186/zad/releases/download/v1.69/zad-1.69.apk",
-  "sha256": "9d6039e764b04e4c1a2485493fb74cb9d6bd6ed1cfb65f8691dfebd585a427f1",
-  "notes": "«أصواتي»: سمّي أصواتك من موبايلك، واحذف، واختار صوت لكل صلاة، والافتراضي نغمة النظام لو مفيش صوت مختار.",
-  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+   "versionCode": 70,
+   "versionName": "1.70",
+   "apk": "https://github.com/zad-app186/zad/releases/download/v1.70/zad-1.70.apk",
+   "sha256": "dccdd75dd2dce3e09b4cfd46aa6f1d64ceb59b778db63441c15485ee673d282a",
+   "notes": "صوت مستقل للإقامة، وتصنيفات في «أصواتي»: الأذان والإقامة، لكل واحد صوته من موبايلك ونغمة النظام لو مفيش اختيار.",
+   "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
