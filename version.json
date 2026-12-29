@@ -1,8 +1,8 @@
 {
- "versionCode": 47,
- "versionName": "1.46",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.46/zad-1.46.apk",
- "sha256": "90ef71462ebb59a3dbfd708b7e505379b9788bb4b9a04799ccdf22cfc6caa626",
- "notes": "المكتبة: كتاب الصلاة من المغني لابن قدامة، ٥٧٧ بابًا و٢١٨٤ مقطعًا بنص حرفي وعناوين من المصدر والموضع تحت كل مقطع. ثمانية أبواب متاحة والباقي قريبًا.",
+ "versionCode": 48,
+ "versionName": "1.47",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.47/zad-1.47.apk",
+ "sha256": "70089d472ab17242f27a3fbd7008ae4b5b960bd8022fbb36f7db606b5184aefd",
+ "notes": "المكتبة: كتاب الزكاة من المغني لابن قدامة (٢٧١ بابًا و١١٣٤ مقطعًا) بنص حرفي، واتشال كارت الفقه من الرئيسية والفقه بقى من المكتبة بس. تسعة أبواب متاحة والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
