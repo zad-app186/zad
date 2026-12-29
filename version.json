@@ -1,8 +1,8 @@
 {
- "versionCode": 32,
- "versionName": "1.31",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.31/zad-1.31.apk",
- "sha256": "00100863aab827d598f3f0265d826afca1656f63870492740796803400d9ba53",
- "notes": "فهرس الفقه الجديد: ٥٢ بابًا مرتبة، ١١٩ فصلًا من منهاج الطالبين، بحث يتجاهل التشكيل وزر نسخ لكل فصل.",
+ "versionCode": 33,
+ "versionName": "1.32",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.32/zad-1.32.apk",
+ "sha256": "92c88917650c8ea6b3c780d6eaad37c879c73bf92c9d9819b9ece71dafa9bf80",
+ "notes": "المصحف بشكل الصفحة المطبوعة: ٦٠٤ صفحة، ١٥ سطرًا، هيدر الجزء والسورة، رقم صفحة، تقليب أفقي، مع بقاء البحث والنسخ.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
