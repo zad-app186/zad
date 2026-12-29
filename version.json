@@ -1,8 +1,8 @@
 {
- "versionCode": 38,
- "versionName": "1.37",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.37/zad-1.37.apk",
- "sha256": "86d80e29b2a06d5d94644b08889f0320b89d724479ad7c45d5622ddff308758f",
- "notes": "صفحة المصحف بألوان بيضاء (إطار، أرقام الآيات، رقم الصفحة) + إصلاحات الغزوات: تنظيف النصوص، عناوين قصيرة، وغزوة تبوك.",
+ "versionCode": 39,
+ "versionName": "1.38",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.38/zad-1.38.apk",
+ "sha256": "519604dd0e30377699189048cbc9734719e8eeb13f559af17cf3d288135a544e",
+ "notes": "قاعدة عامة: كل الترقيم والحدود في التطبيق بلون خط الكتابة + إصلاحات الغزوات وغزوة تبوك.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
