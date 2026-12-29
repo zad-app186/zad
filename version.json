@@ -1,8 +1,8 @@
 {
-            "versionCode": 79,
-            "versionName": "1.79",
-            "apk": "https://github.com/zad-app186/zad/releases/download/v1.79/zad-1.79.apk",
-            "sha256": "c3500e9d44a77597eb600ad051da5ba422df7049b1e6fde353f1af195b8b099b",
-            "notes": "صفحة المصحف: خط أكبر وهوامش أقل وضبط أحسن، وزرار تكبير/تصغير محفوظ. التقسيم ٦٠٤ صفحة متحقق بالعد الفعلي على ٦٢٣٦ آية.",
-            "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+                        "versionCode": 80,
+                        "versionName": "1.80",
+                        "apk": "https://github.com/zad-app186/zad/releases/download/v1.80/zad-1.80.apk",
+                        "sha256": "d8c7c8c0d76ff512cf743877437b065251f98e432b329563022d058561651d9e",
+                        "notes": "خط قرآني حقيقي Amiri Quran (رخصة OFL) وشكل صفحة مصحف: الآيات مسحوبة على عرض السطر، أرقام الآيات في زخرفة نجمية، وخلفية ورقية دافئة. شيل شريط التنقل السفلي والتنقل بالتمرير/السحب. مكية أو مدنية لكل سورة، والجزء والحزب في أعلى كل صفحة (٦٠ حزبًا).",
+                        "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
