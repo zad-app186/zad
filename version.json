@@ -1,8 +1,8 @@
 {
- "versionCode": 67,
- "versionName": "1.66",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.66/zad-1.66.apk",
- "sha256": "942fcdaa3855a7cb583a9e3dc51d0a16364ccb46a648ec02fb21fc5642fe2bf1",
- "notes": "قائمة صوت الأذان بقت «من موبايلك» بس: اتشالت الأصوات المضمّنة (حجم التطبيق نزل لـ١١ م.ب)، ولو مفيش صوت مختار التنبيه بيشتغل بنغمة النظام، والإعدادات القديمة بترجع لـ«مفيش صوت» من غير أخطاء.",
+ "versionCode": 68,
+ "versionName": "1.67",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.67/zad-1.67.apk",
+ "sha256": "6523919f20d88f06d729ec7b2ff595d0f1262f38abd69f4f2fad058b1decbcad",
+ "notes": "المكتبة: باب القضاء والقدر — «القضاء والقدر» للبيهقي، ٣٠ بابًا و٦٦٩ أثرًا. أربعة وعشرون بابًا متاحًا من ٢٧.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
