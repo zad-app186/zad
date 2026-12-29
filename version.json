@@ -1,8 +1,8 @@
 {
- "versionCode": 56,
- "versionName": "1.55",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.55/zad-1.55.apk",
- "sha256": "4eda9176e2feff35e57f8df005fc8f17b1c9cb07142ed85a7c94f52b2b4638a3",
- "notes": "المكتبة: باب باقي المعاملات من المغني (١٨ كتابًا: الرهن، المفلس، الحجر، الصلح، الحوالة، الشركة، الوكالة، الإقرار، العارية، الغصب، الشفعة، المساقاة، الإجارات، إحياء الموات، الوقوف، الهبة، اللقطة، اللقيط) — ١٢٠٧ بابًا و٤٨٢٦ مقطعًا. ستة عشر بابًا متاحًا.",
+ "versionCode": 57,
+ "versionName": "1.56",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.56/zad-1.56.apk",
+ "sha256": "30c517075663e02c0a6845a6651b9ac0ae8115b548dff9c3a3da09aa58ca3214",
+ "notes": "المكتبة: باب علوم القرآن من «الإتقان» للسيوطي (٧٧ بابًا و١٠٥١٦ مقطعًا)، وشاشة «عن التطبيق» فيها نص تعريف صاحب التطبيق. سبعة عشر بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
