@@ -1,8 +1,8 @@
 {
- "versionCode": 44,
- "versionName": "1.43",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.43/zad-1.43.apk",
- "sha256": "9afb1ea209fad27a0ebcf321ef90ce8ae719ba2ac759434723321c2d4e0bcfe2",
- "notes": "قصص الأنبياء اتبنت من جديد: ٢٤ بابًا بترتيب واحد من آدم لمحمد ﷺ، كل نبي بسرده المتصل من الطبري أو ابن كثير، ومحمد ﷺ من سيرة ابن هشام، واسم المصدر تحت كل باب.",
+ "versionCode": 45,
+ "versionName": "1.44",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.44/zad-1.44.apk",
+ "sha256": "c6d8d8747d843fb0df8e09d8002bb3b377599e475ab0b224de139a4e3282d5e2",
+ "notes": "المكتبة الجديدة: ٥ أقسام و١٧ بابًا، ستة أبواب متاحة الآن (الأسماء والصفات، الملائكة، السيرة، الشمائل، إعجاز القرآن، علامات الساعة) بنصوص حرفية من كتب محققة مع الموضع تحت كل مقطع، والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
