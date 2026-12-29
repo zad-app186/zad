@@ -1,8 +1,8 @@
 {
- "versionCode": 43,
- "versionName": "1.42",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.42/zad-1.42.apk",
- "sha256": "cbdcddcafd20c7cc483f013cbbb7615b1dfafc2774617b5918302633027f25bb",
- "notes": "قسم الغزوات بقى كامل: ٢٨ غزوة بترتيبها الزمني من الأبواء لتبوك، ومؤتة والسرايا اتسمّت سرية، والأسماء المشهورة باسمين مكتوبة بالاسمين، وكل باب بسرده من المصدر.",
+ "versionCode": 44,
+ "versionName": "1.43",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.43/zad-1.43.apk",
+ "sha256": "9afb1ea209fad27a0ebcf321ef90ce8ae719ba2ac759434723321c2d4e0bcfe2",
+ "notes": "قصص الأنبياء اتبنت من جديد: ٢٤ بابًا بترتيب واحد من آدم لمحمد ﷺ، كل نبي بسرده المتصل من الطبري أو ابن كثير، ومحمد ﷺ من سيرة ابن هشام، واسم المصدر تحت كل باب.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
