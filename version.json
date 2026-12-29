@@ -1,8 +1,8 @@
 {
-        "versionCode": 75,
-        "versionName": "1.75",
-        "apk": "https://github.com/zad-app186/zad/releases/download/v1.75/zad-1.75.apk",
-        "sha256": "6001ebf258ac5aea8a8a3bf332d4085a6513d38ef061c1dc0655522dd0935819",
-        "notes": "الفتاوى الكبرى لابن تيمية كاملة: ١٢٦٧ مسألة بعناوينها الأصلية و٣٦٤٢ مقطعًا، نص حرفي من OpenITI (Shamela0009690).",
-        "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
+         "versionCode": 76,
+         "versionName": "1.76",
+         "apk": "https://github.com/zad-app186/zad/releases/download/v1.76/zad-1.76.apk",
+         "sha256": "841ea994f98b49faeba941b518fbee49a20f3e6848b7c3e57576317d59c56860",
+         "notes": "المفضلة في المصحف: نجمة لكل سورة وقسم مفضلة في أعلى الشاشة، ومتابعة القراءة انتقلت من الرئيسية لأعلى المصحف.",
+         "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
