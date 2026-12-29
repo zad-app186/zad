@@ -1,8 +1,8 @@
 {
- "versionCode": 33,
- "versionName": "1.32",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.32/zad-1.32.apk",
- "sha256": "92c88917650c8ea6b3c780d6eaad37c879c73bf92c9d9819b9ece71dafa9bf80",
- "notes": "المصحف بشكل الصفحة المطبوعة: ٦٠٤ صفحة، ١٥ سطرًا، هيدر الجزء والسورة، رقم صفحة، تقليب أفقي، مع بقاء البحث والنسخ.",
+ "versionCode": 34,
+ "versionName": "1.33",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.33/zad-1.33.apk",
+ "sha256": "2bd72842c9ccf907d21aac93d275705c972ebcbd36e0b453770cf2614e593f6f",
+ "notes": "إصلاح أرقام الآيات في صفحة المصحف وهيدر السورة، وإضافة مصدر وترخيص صفحات المصحف في «عن التطبيق».",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
