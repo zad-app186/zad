@@ -1,8 +1,8 @@
 {
- "versionCode": 50,
- "versionName": "1.49",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.49/zad-1.49.apk",
- "sha256": "725bb38de834dcb511b17bb6133ce9cd5c8636abe2730c1388be258a7f9ac729",
- "notes": "المكتبة: كتاب الصيام من المغني لابن قدامة (١١٢ بابًا و٤١٦ مقطعًا) بنص حرفي وعناوين من المصدر. أحد عشر بابًا متاحًا والباقي قريبًا.",
+ "versionCode": 51,
+ "versionName": "1.50",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.50/zad-1.50.apk",
+ "sha256": "d84824d5b989bdd708382cc0fae57824d2d5888aa958856c9d64ed75b1d19793",
+ "notes": "المكتبة: كتاب الحج من المغني لابن قدامة (٤٧٠ بابًا و١٦٧٥ مقطعًا) بنص حرفي وعناوين من المصدر. اثنا عشر بابًا متاحًا والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
