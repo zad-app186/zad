@@ -1,8 +1,8 @@
 {
- "versionCode": 40,
- "versionName": "1.39",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.39/zad-1.39.apk",
- "sha256": "845fc208e1bf6c5acc7a52be918bad1a0dd58f06de697230727d397fde098",
- "notes": "أرقام الآيات: الرقم في منتصف الدائرة، أبيض بلون خط المصحف، ودائرة متناسقة مع الخط + شكل بديل مزخرف اختياري.",
+ "versionCode": 41,
+ "versionName": "1.40",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.40/zad-1.40.apk",
+ "sha256": "cf20af0ee7ee71b322156cde9a91c0b783dcbbf064dedf59e4da702b2b1093af",
+ "notes": "علامات التشكيل بقت من نفس خط النص وبلونه الأبيض في كل الأقسام + أرقام الآيات زي 1.39.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
