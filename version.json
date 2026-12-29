@@ -1,7 +1,7 @@
 {
  "versionCode": 45,
  "versionName": "1.44",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.44/zad-1.44.apk",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.44/zad-1.44.2.apk",
  "sha256": "c6d8d8747d843fb0df8e09d8002bb3b377599e475ab0b224de139a4e3282d5e2",
  "notes": "المكتبة الجديدة: ٥ أقسام و١٧ بابًا، ستة أبواب متاحة الآن (الأسماء والصفات، الملائكة، السيرة، الشمائل، إعجاز القرآن، علامات الساعة) بنصوص حرفية من كتب محققة مع الموضع تحت كل مقطع، والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
