@@ -1,8 +1,8 @@
 {
- "versionCode": 35,
- "versionName": "1.34",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.34/zad-1.34.2.apk",
- "sha256": "0046cc94cabfb23a7fedab1fabdec2545526fc40b8fd312ef4933ed9da3910aa",
- "notes": "الرقية الشرعية بهيكل جديد: ثلاث مراحل و٣٤ كارتًا، آيات بأرقام سورها وآياتها، مع بحث ونسخ، وأحاديث حصن المسلم.",
+ "versionCode": 37,
+ "versionName": "1.36",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.36/zad-1.36.apk",
+ "sha256": "f79f2edec022c0ca6f5a993f96ef4575f071b5d419afd59c6eff8e02df31a326",
+ "notes": "تنظيف نصوص الغزوات من علامات المصدر، عناوين قصيرة، وإضافة غزوة تبوك (١٩ بابًا).",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
