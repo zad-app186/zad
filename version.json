@@ -1,9 +1,6 @@
 {
- "versionCode": 29,
- "versionName": "1.28",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.28/zad-1.28.apk",
- "sha256": "17eb7b13e2f2d2222be35b0dedd3bde5bdd013bb4f6960a2fe58a288e8dabe45",
- "notes": "قسم الرقية الشرعية: آيات من المصحف وأحاديث الرقية من الصحيحين بمصادرها، بنسخ وبحث بيتجاهل التشكيل.",
- "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json",
- "hijriSha256": ""
+  "versionCode": 30,
+  "versionName": "1.29",
+  "apk": "https://github.com/zad-app186/zad/releases/download/v1.29/zad-1.29.apk",
+  "sha256": "591981ee25b81d2919646c689bd3ed6de029cfc5a5e605b2b7802a44f706f87a"
 }
