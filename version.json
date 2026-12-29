@@ -1,8 +1,8 @@
 {
- "versionCode": 62,
- "versionName": "1.61",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.61/zad-1.61.apk",
- "sha256": "3833a2cc0deb7c0127029b4c1a278ff8a3510c7014035e505df16b63f2a69810",
- "notes": "المكتبة: باب الدعاء والذكر — «الوابل الصيب» لابن القيم، ١٦١ بابًا و١٣١١ مقطعًا. واحد وعشرون بابًا متاحًا.",
+ "versionCode": 63,
+ "versionName": "1.62",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.62/zad-1.62.apk",
+ "sha256": "1c9abb825dbbd75b8f7c9314411c64fe7e51a80158b458ec0b6be72d6c52c516",
+ "notes": "المكتبة: باب الآداب والأخلاق — «الأدب المفرد» للبخاري، ٦٤٣ بابًا و١٣٥٥ حديثًا مع تخريج الألباني. اثنان وعشرون بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
