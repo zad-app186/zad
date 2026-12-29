@@ -1,8 +1,8 @@
 {
- "versionCode": 51,
- "versionName": "1.50",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.50/zad-1.50.apk",
- "sha256": "d84824d5b989bdd708382cc0fae57824d2d5888aa958856c9d64ed75b1d19793",
- "notes": "المكتبة: كتاب الحج من المغني لابن قدامة (٤٧٠ بابًا و١٦٧٥ مقطعًا) بنص حرفي وعناوين من المصدر. اثنا عشر بابًا متاحًا والباقي قريبًا.",
+ "versionCode": 52,
+ "versionName": "1.51",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.51/zad-1.51.apk",
+ "sha256": "c888d1b9644fe69ce259cc891a3f3df9cfe413dc2621faa45fe009eaff8eaff7",
+ "notes": "المكتبة: كتاب البيوع (المعاملات) من المغني لابن قدامة (٤٣٠ بابًا و١٦٥٣ مقطعًا) بنص حرفي وعناوين من المصدر. ثلاثة عشر بابًا متاحًا والباقي قريبًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
