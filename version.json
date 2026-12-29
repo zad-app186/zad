@@ -1,8 +1,8 @@
 {
- "versionCode": 39,
- "versionName": "1.38",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.38/zad-1.38.apk",
- "sha256": "519604dd0e30377699189048cbc9734719e8eeb13f559af17cf3d288135a544e",
- "notes": "قاعدة عامة: كل الترقيم والحدود في التطبيق بلون خط الكتابة + إصلاحات الغزوات وغزوة تبوك.",
+ "versionCode": 40,
+ "versionName": "1.39",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.39/zad-1.39.apk",
+ "sha256": "845fc208e1bf6c5acc7a52be918bad1a0dd58f06de697230727d397fde098",
+ "notes": "أرقام الآيات: الرقم في منتصف الدائرة، أبيض بلون خط المصحف، ودائرة متناسقة مع الخط + شكل بديل مزخرف اختياري.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
