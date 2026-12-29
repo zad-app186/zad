@@ -1,8 +1,8 @@
 {
- "versionCode": 59,
- "versionName": "1.58",
- "apk": "https://github.com/zad-app186/zad/releases/download/v1.58/zad-1.58.apk",
- "sha256": "80fe64c9c3a2fc5d4853f624fe774cea76642781fb904cf6a5d0065f6dcd09c5",
- "notes": "المكتبة: باب مصطلح الحديث — «إرشاد طلاب الحقائق» للنووي، ٦٧ بابًا و١٤٠٠ مقطع. ثمانية عشر بابًا متاحًا.",
+ "versionCode": 60,
+ "versionName": "1.59",
+ "apk": "https://github.com/zad-app186/zad/releases/download/v1.59/zad-1.59.apk",
+ "sha256": "6437a3290fb1993c11ffb89e38013033704feb0d00d34becb6f28fd9e98dc7da",
+ "notes": "المكتبة: باب الصحابة — «الاستيعاب في معرفة الأصحاب» لابن عبد البر، ٤٠٦ أبواب و١٥٣١٧ مقطعًا. تسعة عشر بابًا متاحًا.",
  "hijri": "https://raw.githubusercontent.com/zad-app186/zad/main/hijri-1448.json"
 }
